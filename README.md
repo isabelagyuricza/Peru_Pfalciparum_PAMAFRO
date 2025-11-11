@@ -1,4 +1,4 @@
-**Malaria control and the unexpected spread of diagnostic-resistant Plasmodium falciparum in Peru**  
+**Malaria control and the unexpected spread of diagnostic-resistant _Plasmodium falciparum_ in Peru**  
 This repository contains the code and data used in the manuscript:  
 _“Malaria control and the unexpected spread of diagnostic-resistant P. falciparum in Peru.”_ by Gerdes Gyuricza et al.  
 
