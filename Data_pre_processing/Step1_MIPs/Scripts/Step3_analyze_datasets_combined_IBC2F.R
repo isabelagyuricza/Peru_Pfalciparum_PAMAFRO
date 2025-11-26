@@ -52,6 +52,7 @@ low_cov_prop <- repool_annot %>%
   mutate(prop = n / sum(n)) %>% 
   ungroup()
 
+# Supplemental Figure 1 (A)
 pdf("pfhrp_deletion/South_America_project/Dionicia_samples/Results/IBC2F_MIPs/combined_data/coverage_per_year.pdf",
     width = 7, height = 4)
 
@@ -92,6 +93,7 @@ low_cov_prop_prov <- repool_annot %>%
   mutate(prop = n / sum(n)) %>% 
   ungroup()
 
+# Supplemental Figure 1 (B)
 pdf("pfhrp_deletion/South_America_project/Dionicia_samples/Results/IBC2F_MIPs/combined_data/coverage_per_province.pdf",
     width = 7, height = 5)
 
@@ -112,6 +114,38 @@ low_cov_prop_prov %>%
   scale_y_continuous(
     breaks = c(0, 50, 100, 150, 200, 250)
   ) +
+  theme_bw() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
+  labs(y = "Proportion of samples") 
+
+dev.off()
+
+# Supplemental Figure 2
+captured <- repool_annot %>% 
+  mutate(Coverage = case_when(
+    Normalized_coverage < 1 ~ "< 1X",
+    Normalized_coverage >= 1 & Normalized_coverage < 5 ~ "1X-5X",
+    Normalized_coverage >= 5 & Normalized_coverage <= 10 ~ "5X-10X",
+    Normalized_coverage > 10 ~ "> 10X"
+  )) %>% 
+  mutate(captured = ifelse(Coverage %in% c("5X-10X","> 10X"), TRUE, FALSE)) %>% 
+  filter(!is.na(Genotype)) %>% 
+  group_by(year, Genotype, captured) %>% 
+  tally() %>% 
+  mutate(prop = n / sum(n)) %>% 
+  ungroup()
+
+pdf("pfhrp_deletion/South_America_project/Dionicia_samples/Results/IBC2F_MIPs/combined_data/capture_per_year_genotype.pdf",
+    width = 7, height = 4)
+
+captured %>% 
+  mutate(year = factor(year, levels = c(2003:2018))) %>% 
+  ggplot(aes(x = year,
+             y = prop, 
+             fill = captured)) +
+  geom_bar(stat = "identity") +
+  facet_wrap(~ Genotype) +
+  scale_fill_manual(values = c("grey",'#252525')) +
   theme_bw() +
   theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
   labs(y = "Proportion of samples") 
