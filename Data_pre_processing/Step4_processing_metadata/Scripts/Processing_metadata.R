@@ -1,4 +1,4 @@
-################################################################################
+#################################################################################
 ##################### Processing the final metadata  ###########################
 ################################################################################
 
@@ -61,7 +61,7 @@ metadata <- rbind(
                            "Maynas",
                            province)
   )
- 
+
 metadata <- metadata %>% 
   mutate(sample_code = toupper(sample_code),
          collection_date = ifelse(sample_code == "16",
@@ -78,15 +78,15 @@ metadata <- metadata %>%
                                      parasitemia))) %>% 
   mutate(parasitemia = as.numeric(parasitemia)) %>% 
   mutate(sample_code = ifelse(grepl("^PE03F02", sample_code), 
-                                gsub("_","-", sample_code),
+                              gsub("_","-", sample_code),
                               sample_code)) %>% 
   filter(sample_code != "MDP6282") %>% # This is vivax according to Hugo, exclude it.
   mutate(collection_date = dmy(collection_date)) %>% 
   arrange(year) %>% 
   unique() %>% 
   mutate(note = ifelse(sample_code == "16",
-              "Uncertain day of collection",
-              note)) # Adding info about sample 16 for record. 
+                       "Uncertain day of collection",
+                       note)) # Adding info about sample 16 for record. 
 
 # Load metadata for previous samples 
 previous_metadata <- read.csv("pfhrp_deletion/South_America_project/Lab_Work/Results_6_29_23/qPCR_deletion_calls.csv") %>%
@@ -165,31 +165,37 @@ deletion_status <- deletion_status %>%
 metadata <- metadata %>% 
   # Keeping all the samples that we have metadata for
   full_join(deletion_status %>% 
-               select(sample_name, Final_genotype),
-             by = c("sample_code" = "sample_name")) %>% 
+              select(sample_name, Final_genotype),
+            by = c("sample_code" = "sample_name")) %>% 
   rename(qPCR_Genotype = Final_genotype) %>% 
   # Let's transform everything that was not reliable into NA
   mutate(qPCR_Genotype = ifelse(qPCR_Genotype
-                                 %in% 
+                                %in% 
                                   c("Invalid - insufficient DNA",
-                                  "Possible deletion - manual review required",
-                                  "CT < 15, possible artifact"),
+                                    "Possible deletion - manual review required",
+                                    "CT < 15, possible artifact"),
                                 NA,
                                 qPCR_Genotype)) %>% 
   mutate(PCR_Genotype = ifelse(HRP2 == 1 & HRP3 == 1, 
-                                     "Wild-type",
-                                     ifelse(HRP2 == 0 & HRP3 == 1, 
-                                            "hrp2 deleted only",
-                                            ifelse(HRP2 == 1 & HRP3 == 0, 
-                                                   "hrp3 deleted only",
-                                                   ifelse(HRP2 == 0 & HRP3 == 0, 
-                                                          "Double deleted",
-                                                          NA))))) %>% 
+                               "Wild-type",
+                               ifelse(HRP2 == 0 & HRP3 == 1, 
+                                      "hrp2 deleted only",
+                                      ifelse(HRP2 == 1 & HRP3 == 0, 
+                                             "hrp3 deleted only",
+                                             ifelse(HRP2 == 0 & HRP3 == 0, 
+                                                    "Double deleted",
+                                                    NA))))) %>% 
   select(sample_code, project_name, collection_date, year, region, province, 
          district, community, parasitemia, hrp_genotyping, HRP2, HRP3, 
          qPCR_Genotype, PCR_Genotype) %>%   
   # There is a sample with no year info, for some reason
-  filter(!is.na(year))
+  filter(!is.na(year)) %>% 
+  mutate(qPCR_data_present = ifelse(
+    !is.na(qPCR_Genotype), TRUE, FALSE),
+    PCR_data_present = ifelse(
+      !is.na(PCR_Genotype), TRUE, FALSE),
+    Data_match = ifelse(
+      qPCR_Genotype == PCR_Genotype, TRUE, FALSE))
 
 # We are using our qPCR results as gold standard, and so if the genotypes don't
 # match, I am using my results to replace the PCR from Cayetano Peru. 
@@ -203,9 +209,9 @@ metadata <- metadata %>%
       # use qPCR genotype from UNC as gold standard.
       qPCR_data_present == TRUE & PCR_data_present == TRUE &
         Data_match == FALSE,
-    qPCR_Genotype,
-    PCR_Genotype
-  )))
+      qPCR_Genotype,
+      PCR_Genotype
+    )))
 
 metadata_final <- metadata %>% 
   # Using either genotype to make calls now
