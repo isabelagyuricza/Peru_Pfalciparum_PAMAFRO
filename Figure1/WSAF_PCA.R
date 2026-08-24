@@ -82,6 +82,24 @@ annot <- read.csv("pfhrp_deletion/South_America_project/Pf7_WGS_analysis/Results
 # There are NAs in the wsaf data, and so, I'll try inputting data first. 
 # Using the same method as "get_wsaf()" from MIPanalyzer.
 
+# Calculating proportion of missingness 
+n_missing <- sum(is.na(wsaf_new))
+n_total <- nrow(wsaf_new) * ncol(wsaf_new)
+prop_missing <- n_missing / n_total
+
+prop_missing
+prop_missing * 100
+
+# Missingness per sample
+sample_missing <- rowMeans(is.na(wsaf_new))
+
+summary(sample_missing)
+
+# Missingness per SNP/locus
+locus_missing <- colMeans(is.na(wsaf_new))
+
+summary(locus_missing)
+
 locus_impute <- apply(wsaf_new, 2, median, na.rm = TRUE)
 
 locus_impute <- outer(rep(1, nrow(wsaf_new)), locus_impute)

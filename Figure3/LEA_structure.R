@@ -39,7 +39,7 @@ annot <- read.csv("pfhrp_deletion/South_America_project/Dionicia_samples/Results
 # Convert VCF to geno format
 vcf_tidy <- vcf %>% 
   extract_gt_tidy() %>% 
-  select(Key, gt_GT, Indiv) %>% 
+  select(VariantKey, gt_GT, Indiv) %>% 
   mutate(gt1 = str_split_fixed(gt_GT, "/", n = 2)[,1],
          gt2 = str_split_fixed(gt_GT, "/", n = 2)[,2],
          geno_code = case_when(
@@ -58,7 +58,7 @@ vcf_tidy <- vcf %>%
 # Now we need to rotate the table so individuals are columns and genotypes are rows
 geno <- vcf_tidy %>% 
   pivot_wider(names_from = Indiv, values_from = geno_code) %>% 
-  select(-Key)
+  select(-VariantKey)
 
 # writing geno file to computer
 write.table(geno, 
@@ -274,7 +274,7 @@ ggplot() +
     guide = guide_legend(order = 1)
   ) +
   
-  facet_wrap(~ Genotype, ncol = 2, scales = "free_x") +
+  facet_wrap(~ Genotype, ncol = 2, scales = "free") +
   labs(x = "Sample", y = "Ancestry proportion (K = 5)") +
   theme_bw() +
   theme(
@@ -285,3 +285,107 @@ ggplot() +
 
 dev.off()
 
+
+# Trying another visualization
+
+# Creating consecutive sample positions within each genotype and period
+sample_positions <- year_bar %>%
+  distinct(Genotype, Indiv, PAMAFRO) %>%
+  mutate(
+    PAMAFRO = factor(
+      PAMAFRO,
+      levels = c("Pre", "During", "Post")
+    )
+  ) %>%
+  arrange(Genotype, PAMAFRO, Indiv) %>%
+  group_by(Genotype) %>%
+  mutate(Sample_position = row_number()) %>%
+  ungroup()
+
+q_long_plot <- q_long %>%
+  left_join(
+    sample_positions,
+    by = c("Genotype", "Indiv")
+  )
+
+# Ordering PAMAFRO periods while keeping the original values
+year_bar_plot <- year_bar %>%
+  left_join(
+    sample_positions,
+    by = c("Genotype", "Indiv", "PAMAFRO")) %>% 
+  mutate(
+    PAMAFRO = factor(
+      PAMAFRO,
+      levels = c("Pre", "During", "Post")
+    )
+  )
+
+
+pdf("pfhrp_deletion/South_America_project/Dionicia_samples/Results/Downstream_analysis/Plots/admixture_plot_by_genotype_pamafro_v2.pdf",
+    width = 11, height = 2.8)
+
+ggplot() +
+  
+  # Plotting the PAMAFRO period below each sample
+  geom_tile(
+    data = year_bar_plot,
+    aes(
+      x = Sample_position,
+      y = -0.05,
+      fill = PAMAFRO
+    ),
+    height = 0.08,
+    width = 1
+  ) +
+  scale_fill_viridis_d(
+    name = "PAMAFRO period",
+    option = "D",
+    breaks = c("Pre", "During", "Post"),
+    drop = FALSE
+  ) +
+  
+  new_scale_fill() +
+  
+  # Plotting ancestry proportions for each sample
+  geom_col(
+    data = q_long_plot,
+    aes(
+      x = Sample_position,
+      y = Proportion,
+      fill = Ancestry
+    ),
+    width = 1
+  ) +
+  scale_fill_manual(
+    name = "Ancestry",
+    values = c(
+      "#8dd3c7",
+      "#ffffb3",
+      "#bebada",
+      "#fb8072",
+      "#80b1d3"
+    )
+  ) +
+  
+  facet_grid(
+    cols = vars(Genotype),
+    scales = "free_x",
+    space = "free_x",
+  ) +
+  scale_x_continuous(
+    expand = expansion(mult = 0)
+  ) +
+  labs(
+    x = "Sample",
+    y = "Ancestry proportion (K = 5)"
+  ) +
+  theme_bw() +
+  theme(
+    axis.text.x = element_blank(),
+    axis.ticks.x = element_blank(),
+    legend.position = "right",
+    panel.grid.major.x = element_blank(),
+    panel.grid.minor.x = element_blank()
+  ) 
+
+dev.off()

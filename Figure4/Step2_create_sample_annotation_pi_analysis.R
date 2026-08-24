@@ -43,21 +43,3 @@ write.table(annot, "pfhrp_deletion/South_America_project/Dionicia_samples/Result
             quote = FALSE, 
             sep = "\t",
             col.names = FALSE)
-
-# # Now, let's keep only samples with enough coverage and then sample 18 random 
-# samples of each year group to test keeping the sample size the same across 
-# year groups
-
-set.seed(2025)
-
-annot <- annot %>%
-  filter(sample_code %in% kept$V1) %>%
-  group_by(year_group) %>%
-  slice_sample(n = 18) %>%
-  ungroup()
-
-write.table(annot, "pfhrp_deletion/South_America_project/Dionicia_samples/Results/samples_per_year_group_subset.tsv",
-            row.names = FALSE,
-            quote = FALSE, 
-            sep = "\t",
-            col.names = FALSE)

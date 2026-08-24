@@ -11,7 +11,7 @@ _“Malaria control and the unexpected spread of diagnostic-resistant P. falcipa
 - `/Figure3` – Scripts for generating Figure 3
 - `/Figure4` – Scripts for generating Figure 4
 - `/Figure5` – Scripts for generating Figure 5
-- `/Extras` - Scripts for additional analysis and supplemental figures
+- `/Extras` - Scripts and data for additional analysis and supplemental figures
 
 **Data availability**  
 MIP sequencing data generated in this study have been deposited in the NCBI Sequence Read Archive (SRA) under BioProject [to be added upon publication].  

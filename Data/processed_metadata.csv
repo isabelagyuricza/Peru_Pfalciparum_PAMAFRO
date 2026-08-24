@@ -537,47 +537,47 @@ PE01F09,find,2007,2007,Loreto,Maynas,San Juan Bautista,,1525.4,Yes,1,0,Double de
 PE01F10,find,2007,2007,Loreto,Maynas,San Juan Bautista,,3176.3,Yes,1,0,hrp3 deleted only
 PE01F12,find,2007,2007,Loreto,Maynas,San Juan Bautista,,5371.3,Yes,0,0,Double deleted
 PE01F13,find,2007,2007,Loreto,Maynas,San Juan Bautista,,5965.2,Yes,0,0,Double deleted
-PE01F14,find,2007,2007,Loreto,Maynas,San Juan Bautista,,NA,Yes,1,0,hrp3 deleted only
+PE01F14,find,2007,2007,Loreto,Maynas,San Juan Bautista,,6182.8,Yes,1,0,hrp3 deleted only
 PE02F19,find,2008,2008,Loreto,Loreto,Tigre,,4292.3,Yes,1,0,Double deleted
 PE02F20,find,2008,2008,Loreto,Requena,Requena,Arica,3255.2,No,NA,NA,Double deleted
 PE02F21,find,2008,2008,Loreto,Maynas,San Juan Bautista,,5303.5,No,NA,NA,Wild-type
-PE02F23,find,2008,2008,Loreto,Maynas,Napo,Arabela,NA,Yes,0,0,Double deleted
-PE02F24,find,2008,2008,Loreto,Maynas,Punchana,Río Momon,NA,Yes,0,0,hrp3 deleted only
+PE02F23,find,2008,2008,Loreto,Maynas,Napo,Arabela,7.8,Yes,0,0,Double deleted
+PE02F24,find,2008,2008,Loreto,Maynas,Punchana,Río Momon,6.1,Yes,0,0,hrp3 deleted only
 PE02F25,find,2008,2008,Loreto,Alto Amazonas,Lagunas,Nucuray,27375.6,Yes,1,0,hrp3 deleted only
 PE02F26,find,2008,2008,Loreto,Maynas,San Juan Bautista,,11152.3,No,NA,NA,NA
-PE02F27,find,2008,2008,Loreto,Maynas,San Juan Bautista,Ex petroleros,NA,No,NA,NA,Wild-type
+PE02F27,find,2008,2008,Loreto,Maynas,San Juan Bautista,Ex petroleros,6910.5,No,NA,NA,Wild-type
 PE02F28,find,2008,2008,Loreto,Maynas,San Juan Bautista,,13708.3,Yes,1,1,Wild-type
 PE02F29,find,2008,2008,Loreto,Maynas,San Juan Bautista,Ex petroleros,10152.5,Yes,0,1,Wild-type
 PE02F30,find,2008,2008,Loreto,Maynas,San Juan Bautista,Ex petroleros,18998.8,Yes,1,1,Wild-type
 PE02F32,find,2008,2008,Loreto,Maynas,San Juan Bautista,,21794.1,No,NA,NA,Double deleted
 RCN,find,2008,2008,Loreto,Maynas,San Juan Bautista,,NA,No,NA,NA,NA
 PE02F01,find,2008,2008,Loreto,Maynas,Mazán,,4277.5,Yes,0,0,Double deleted
-PE02F02,find,2008,2008,Loreto,Maynas,El dorado,,NA,Yes,1,0,hrp3 deleted only
+PE02F02,find,2008,2008,Loreto,Maynas,El dorado,,6395.1,Yes,1,0,hrp3 deleted only
 PE02F03,find,2008,2008,Loreto,Maynas,Iquitos,,2468.6,No,NA,NA,hrp2 deleted only
 PE02F04,find,2008,2008,Loreto,Maynas,Mazán,,16114.3,Yes,1,0,hrp3 deleted only
 PE02F05,find,2008,2008,Loreto,Maynas,Iquitos,,11353.5,No,NA,NA,hrp3 deleted only
 PE02F06,find,2008,2008,Loreto,Maynas,Urcomiraño,,3177.6,No,NA,NA,hrp3 deleted only
 PE02F07,find,2008,2008,Loreto,Maynas,San Juan Bautista,,5291.6,Yes,0,0,Double deleted
-PE02F08,find,2008,2008,Loreto,Maynas,Yaranayuto,,NA,No,NA,NA,Double deleted
+PE02F08,find,2008,2008,Loreto,Maynas,Yaranayuto,,6404.7,No,NA,NA,Double deleted
 PE02F09,find,2008,2008,Loreto,Maynas,Yaranayuto,,3543.3,Yes,0,0,Double deleted
-PE02F10,find,2008,2008,Loreto,Maynas,Yaranayuto,,NA,Yes,0,0,Double deleted
+PE02F10,find,2008,2008,Loreto,Maynas,Yaranayuto,,8642.9,Yes,0,0,Double deleted
 PE02F11,find,2008,2008,Loreto,Maynas,San Juan Bautista,,10624.2,No,NA,NA,hrp3 deleted only
 PE02F12,find,2008,2008,Loreto,Loreto,Tigre,Ituto,11149.8,No,NA,NA,hrp3 deleted only
 PE02F13,find,2008,2008,Loreto,Maynas,San Juan Bautista,,3840.6,No,NA,NA,hrp3 deleted only
-PE02F14,find,2008,2008,Loreto,Maynas,San Juan Bautista,,NA,Yes,1,0,hrp3 deleted only
+PE02F14,find,2008,2008,Loreto,Maynas,San Juan Bautista,,61185.8,Yes,1,0,hrp3 deleted only
 PE02F15,find,2008,2008,Loreto,Maynas,Napo,Curaray,4933.3,No,NA,NA,Double deleted
 PE02F16,find,2008,2008,Loreto,Maynas,Napo,Curaray,10324.4,Yes,0,0,Double deleted
 PE02F17,find,2008,2008,Loreto,Maynas,San Juan Bautista,Ex petroleros,4449.9,Yes,1,1,Wild-type
 PE02F18,find,2008,2008,Loreto,Maynas,San Juan Bautista,,2162.2,No,NA,NA,NA
 PSJ01,find,2009,2009,Loreto,Maynas,San Juan Bautista,,187,No,NA,NA,NA
 PS02,find,2009,2009,Loreto,Maynas,San Juan Bautista,,14067,No,NA,NA,Wild-type
-PS03,find,2009,2009,Loreto,Maynas,San Juan Bautista,,NA,No,NA,NA,Wild-type
+PS03,find,2009,2009,Loreto,Maynas,San Juan Bautista,,7276,No,NA,NA,Wild-type
 PS04,find,2009,2009,Loreto,Maynas,San Juan Bautista,,4585.5,No,NA,NA,Wild-type
 PS05,find,2009,2009,Loreto,Maynas,San Juan Bautista,,29281.5,No,NA,NA,Wild-type
 PS06,find,2009,2009,Loreto,Maynas,San Juan Bautista,,2155,No,NA,NA,hrp3 deleted only
 PS07,find,2009,2009,Loreto,Maynas,San Juan Bautista,,25967.5,No,NA,NA,Wild-type
 PS08,find,2009,2009,Loreto,Maynas,San Juan Bautista,,4260,No,NA,NA,Double deleted
-PS09,find,2009,2009,Loreto,Maynas,San Juan Bautista,,NA,No,NA,NA,NA
+PS09,find,2009,2009,Loreto,Maynas,San Juan Bautista,,7388,No,NA,NA,NA
 PS10,find,2009,2009,Loreto,Maynas,San Juan Bautista,,1560,No,NA,NA,hrp3 deleted only
 PS11,find,2009,2009,Loreto,Maynas,San Juan Bautista,,3480,No,NA,NA,NA
 PS12,find,2009,2009,Loreto,Maynas,San Juan Bautista,,1350,No,NA,NA,hrp3 deleted only
@@ -589,7 +589,7 @@ PS17,find,2009,2009,Loreto,Maynas,San Juan Bautista,,5490,No,NA,NA,NA
 PR01,find,2009,2009,Loreto,Requena,Requena,,NA,No,NA,NA,NA
 PR02,find,2009,2009,Loreto,Requena,Requena,,1153,No,NA,NA,Double deleted
 PR03,find,2009,2009,Loreto,Requena,Requena,,254,No,NA,NA,Double deleted
-PR04,find,2009,2009,Loreto,Requena,Requena,,NA,No,NA,NA,Double deleted
+PR04,find,2009,2009,Loreto,Requena,Requena,,687,No,NA,NA,Double deleted
 PR05,find,2009,2009,Loreto,Requena,Requena,,24,No,NA,NA,NA
 PR06,find,2009,2009,Loreto,Requena,Requena,,2305.5,No,NA,NA,Double deleted
 PR07,find,2009,2009,Loreto,Requena,Requena,,315,No,NA,NA,Double deleted
@@ -597,11 +597,11 @@ PR08,find,2009,2009,Loreto,Requena,Requena,,355,No,NA,NA,Double deleted
 PR09,find,2009,2009,Loreto,Requena,Requena,,1782,No,NA,NA,Double deleted
 PR10,find,2009,2009,Loreto,Requena,Requena,,205,No,NA,NA,Double deleted
 PR11,find,2009,2009,Loreto,Requena,Requena,,35.5,No,NA,NA,NA
-PR12,find,2009,2009,Loreto,Requena,Requena,,NA,No,NA,NA,NA
+PR12,find,2009,2009,Loreto,Requena,Requena,,6,No,NA,NA,NA
 PC01,find,2009,2009,Loreto,Mariscal Ramón Castilla,Ramón Castilla,Caballococha,NA,No,NA,NA,NA
 PC02,find,2009,2009,Loreto,Mariscal Ramón Castilla,Ramón Castilla,Caballococha,334.5,No,NA,NA,NA
 PY01,find,2009,2009,Loreto,Alto Amazonas,Yurimaguas,,NA,No,NA,NA,hrp2 deleted only
-PY02,find,2009,2009,Loreto,Alto Amazonas,Yurimaguas,,NA,No,NA,NA,hrp2 deleted only
+PY02,find,2009,2009,Loreto,Alto Amazonas,Yurimaguas,,7500,No,NA,NA,hrp2 deleted only
 PY03,find,2009,2009,Loreto,Alto Amazonas,Yurimaguas,,12691,No,NA,NA,NA
 PY04,find,2009,2009,Loreto,Alto Amazonas,Yurimaguas,,1400,No,NA,NA,hrp2 deleted only
 PD01,find,2009,2009,Loreto,Maynas,Mazán,,31875,No,NA,NA,NA
@@ -615,15 +615,15 @@ PM06,find,2009,2009,Loreto,Maynas,Mazán,,355,No,NA,NA,hrp2 deleted only
 PM07,find,2009,2009,Loreto,Maynas,Mazán,,18,No,NA,NA,hrp2 deleted only
 PM08,find,2009,2009,Loreto,Maynas,Mazán,,425,No,NA,NA,hrp2 deleted only
 PM09,find,2009,2009,Loreto,Maynas,Mazán,,4779.5,No,NA,NA,Wild-type
-PM10,find,2009,2009,Loreto,Maynas,Mazán,,NA,No,NA,NA,Wild-type
-PM11,find,2009,2009,Loreto,Maynas,Mazán,,NA,No,NA,NA,NA
+PM10,find,2009,2009,Loreto,Maynas,Mazán,,72.5,No,NA,NA,Wild-type
+PM11,find,2009,2009,Loreto,Maynas,Mazán,,776,No,NA,NA,NA
 PM12,find,2009,2009,Loreto,Maynas,Mazán,,2945.5,No,NA,NA,hrp3 deleted only
-PM13,find,2009,2009,Loreto,Maynas,Mazán,,NA,No,NA,NA,NA
+PM13,find,2009,2009,Loreto,Maynas,Mazán,,977,No,NA,NA,NA
 PS18,find,2010,2010,Loreto,Maynas,San Juan Bautista,,3720,No,NA,NA,Double deleted
 PS19,find,2010,2010,Loreto,Maynas,San Juan Bautista,,540,No,NA,NA,Wild-type
 PS20,find,2010,2010,Loreto,Maynas,San Juan Bautista,,225,No,NA,NA,Wild-type
-PS21,find,2010,2010,Loreto,Maynas,San Juan Bautista,,NA,No,NA,NA,Double deleted
-PS22,find,2010,2010,Loreto,Maynas,San Juan Bautista,,NA,No,NA,NA,Double deleted
+PS21,find,2010,2010,Loreto,Maynas,San Juan Bautista,,600,No,NA,NA,Double deleted
+PS22,find,2010,2010,Loreto,Maynas,San Juan Bautista,,6575.5,No,NA,NA,Double deleted
 PS23,find,2010,2010,Loreto,Maynas,San Juan Bautista,,5999,No,NA,NA,Double deleted
 PS24,find,2010,2010,Loreto,Maynas,San Juan Bautista,,2822.5,No,NA,NA,NA
 PS25,find,2010,2010,Loreto,Maynas,San Juan Bautista,,19438.5,No,NA,NA,Wild-type
@@ -644,24 +644,24 @@ PY11,find,2010,2010,Loreto,Alto Amazonas,Yurimaguas,,1500,No,NA,NA,hrp2 deleted 
 PY12,find,2010,2010,Loreto,Alto Amazonas,Yurimaguas,,4842,No,NA,NA,hrp2 deleted only
 PY13,find,2010,2010,Loreto,Alto Amazonas,Yurimaguas,,15540,No,NA,NA,Double deleted
 PY14,find,2010,2010,Loreto,Alto Amazonas,Yurimaguas,,11852,No,NA,NA,hrp2 deleted only
-PA01,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,NA,No,NA,NA,Wild-type
-PA02,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,NA,No,NA,NA,Wild-type
+PA01,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,7673,No,NA,NA,Wild-type
+PA02,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,775,No,NA,NA,Wild-type
 PA03,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,1773,No,NA,NA,hrp2 deleted only
 PA04,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,1306,No,NA,NA,hrp2 deleted only
 PA05,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,42,No,NA,NA,NA
 PA06,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,24,No,NA,NA,NA
-PA07,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,NA,No,NA,NA,NA
+PA07,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,71,No,NA,NA,NA
 PA08,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,4720,No,NA,NA,Wild-type
 PA09,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,59,No,NA,NA,hrp2 deleted only
 PA10,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,1310,No,NA,NA,NA
-PA11,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,NA,No,NA,NA,NA
+PA11,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,683,No,NA,NA,NA
 PA12,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,47,No,NA,NA,NA
 PA13,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,239,No,NA,NA,hrp2 deleted only
 PA14,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,1200,No,NA,NA,NA
 PA15,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,354,No,NA,NA,hrp2 deleted only
-PA16,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,NA,No,NA,NA,Wild-type
+PA16,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,7477,No,NA,NA,Wild-type
 PA17,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,131,No,NA,NA,NA
-PA18,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,NA,No,NA,NA,NA
+PA18,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,985,No,NA,NA,NA
 PA19,find,2010,2010,Ucayali,Maynas,Raimondi,Atalaya,2874,No,NA,NA,Wild-type
 PU01,find,2010,2010,Loreto,Loreto,Urarinas,,0,No,NA,NA,NA
 PU02,find,2010,2010,Loreto,Loreto,Urarinas,,NA,No,NA,NA,NA
@@ -699,25 +699,25 @@ MDP3128,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,12732,Yes,1,1,Wild-typ
 MDP3130,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,13727,Yes,1,1,Wild-type
 MDP3134,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,1806,Yes,1,1,Wild-type
 MDP3138,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,10470,Yes,1,1,Wild-type
-MDP3139,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
-MDP3141,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,1,Double deleted
+MDP3139,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,6145,Yes,0,0,Double deleted
+MDP3141,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,8050,Yes,0,1,Double deleted
 MDP3142,NAMRU,2011,2011,Loreto,Maynas,Punchana,Padrecocha,3971,Yes,0,0,Double deleted
 MDP1040,NAMRU,2012,2012,Loreto,Maynas,San Juan Bautista,CS America,1101,Yes,1,1,Wild-type
 MDP1043,NAMRU,2012,2012,Loreto,Maynas,San Juan Bautista,CS America,297,Yes,0,0,Double deleted
-MDP1046,NAMRU,2012,2012,Loreto,Maynas,San Juan Bautista,CS America,NA,Yes,0,0,Double deleted
+MDP1046,NAMRU,2012,2012,Loreto,Maynas,San Juan Bautista,CS America,71,Yes,0,0,Double deleted
 MDP3148,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,4440,Yes,0,1,hrp2 deleted only
-MDP3150,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,1,hrp2 deleted only
+MDP3150,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,7685,Yes,0,1,hrp2 deleted only
 MDP3151,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,491,Yes,0,1,hrp2 deleted only
 MDP3152,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,4702,Yes,0,1,hrp2 deleted only
 MDP3153,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,3553,Yes,0,1,hrp2 deleted only
 MDP3154,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,344,Yes,0,0,Double deleted
 MDP3155,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,32868,Yes,1,1,Wild-type
 MDP3158,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,22760,Yes,0,1,hrp2 deleted only
-MDP3159,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,1,1,Wild-type
+MDP3159,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,6980,Yes,1,1,Wild-type
 MDP3165,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,36206,Yes,1,1,Wild-type
 MDP3166,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,12330,Yes,0,1,Double deleted
 MDP3170,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,49800,Yes,1,1,Wild-type
-MDP3171,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,1,1,Wild-type
+MDP3171,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,8424,Yes,1,1,Wild-type
 MDP3172,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,22067,Yes,1,1,hrp2 deleted only
 MDP3183,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,517,Yes,0,1,hrp2 deleted only
 MDP3202,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,10946,Yes,0,1,hrp2 deleted only
@@ -730,14 +730,14 @@ MDP3310,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,386,Yes,0,0,Double del
 MDP3321,NAMRU,2012,2012,Loreto,Maynas,Punchana,Padrecocha,15980,Yes,0,0,Double deleted
 MDP4016,NAMRU,2012,2012,Loreto,Maynas,Iquitos,Hospital Apoyo,24783,Yes,0,1,Double deleted
 MDP4018,NAMRU,2012,2012,Loreto,Maynas,Iquitos,Hospital Apoyo,14394,Yes,0,0,Wild-type
-MDP5017,NAMRU,2012,2012,Loreto,Maynas,Iquitos,Amazon Hope,NA,Yes,1,1,hrp2 deleted only
-MDP1069,NAMRU,2013,2013,Loreto,Maynas,San Juan Bautista,CS America,NA,Yes,1,1,Wild-type
+MDP5017,NAMRU,2012,2012,Loreto,Maynas,Iquitos,Amazon Hope,6000,Yes,1,1,hrp2 deleted only
+MDP1069,NAMRU,2013,2013,Loreto,Maynas,San Juan Bautista,CS America,6000,Yes,1,1,Wild-type
 MDP3377,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,412,Yes,0,0,Double deleted
 MDP3567,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,4262,Yes,0,0,Double deleted
 MDP3585,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,11301,Yes,0,0,Double deleted
 MDP3618,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,3220,Yes,0,0,Double deleted
-MDP3627,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
-MDP3628,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
+MDP3627,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,8206,Yes,0,0,Double deleted
+MDP3628,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,9015,Yes,0,0,Double deleted
 MDP3634,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,3713,Yes,0,0,Double deleted
 MDP3640,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,1515,No,NA,NA,Double deleted
 MDP3650,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,10147,No,NA,NA,Double deleted
@@ -745,7 +745,7 @@ MDP3653,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,507,Yes,0,0,Double del
 MDP3655,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,5373,Yes,0,0,Double deleted
 MDP3656,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,2588,Yes,0,0,Double deleted
 MDP3657,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,19330,Yes,0,0,Double deleted
-MDP3659,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
+MDP3659,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,8070,Yes,0,0,Double deleted
 MDP3660,NAMRU,2013,2013,Loreto,Maynas,Punchana,Padrecocha,23471,Yes,0,0,Double deleted
 MDP4039,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,4936,Yes,0,0,Double deleted
 MDP4057,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,31493,Yes,1,1,Wild-type
@@ -753,36 +753,36 @@ MDP4077,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,537,Yes,1,1,Double 
 MDP4079,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,248,Yes,1,0,hrp3 deleted only
 MDP4086,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,22435,Yes,1,0,hrp3 deleted only
 MDP4087,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,1320,Yes,0,0,Double deleted
-MDP4092,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,1,1,Wild-type
+MDP4092,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,60768,Yes,1,1,Wild-type
 MDP4096,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,591,Yes,0,0,Double deleted
 MDP4100,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,1881,Yes,0,0,Double deleted
-MDP4103,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,1,hrp2 deleted only
+MDP4103,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,960,Yes,0,1,hrp2 deleted only
 MDP4106,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,1101,Yes,0,0,Double deleted
 MDP4111,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Hospital Apoyo,5226,Yes,0,0,Double deleted
-MDP5048,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Amazon Hope,NA,Yes,1,1,Double deleted
+MDP5048,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Amazon Hope,7881,Yes,1,1,Double deleted
 MDP5049,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Amazon Hope,4650,Yes,1,1,Double deleted
 MDP5053,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Amazon Hope,478,Yes,0,1,Double deleted
 MDP5060,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Amazon Hope,30388,Yes,0,1,Double deleted
-MDP5066,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Amazon Hope,NA,Yes,1,1,Wild-type
+MDP5066,NAMRU,2013,2013,Loreto,Maynas,Iquitos,Amazon Hope,9221,Yes,1,1,Wild-type
 PE03F01,find,2014,2014,Loreto,Maynas,San Juan Bautista,Rosales,5252,Yes,0,0,Double deleted
 PE03F02-19022014,find,2014,2014,Loreto,Maynas,San Juan Bautista,Rosales,NA,Yes,0,1,Double deleted
 PE03F02-21052014,find,2014,2014,Loreto,Maynas,San Juan Bautista,Rosales,NA,Yes,0,1,Wild-type
 PE03F03,find,2014,2014,Loreto,Maynas,San Juan Bautista,Camelias,41354,Yes,1,1,Double deleted
 PE03F04,find,2014,2014,Loreto,Maynas,San Juan Bautista,Santa Clara,4584.3,No,NA,NA,hrp2 deleted only
-PE03F05,find,2014,2014,Loreto,Maynas,San Juan Bautista,Santa Clara,NA,No,NA,NA,Double deleted
+PE03F05,find,2014,2014,Loreto,Maynas,San Juan Bautista,Santa Clara,8240.6,No,NA,NA,Double deleted
 PE03F06,find,2014,2014,Loreto,Maynas,San Juan Bautista,Santa Clara,4791.7,No,NA,NA,Double deleted
 PE03F07,find,2014,2014,Loreto,Maynas,San Juan Bautista,Santa Clara,NA,No,NA,NA,Double deleted
-PE03F08,find,2014,2014,Loreto,Maynas,San Juan Bautista,Santa Clara,NA,No,NA,NA,hrp2 deleted only
+PE03F08,find,2014,2014,Loreto,Maynas,San Juan Bautista,Santa Clara,6627.6,No,NA,NA,hrp2 deleted only
 PE03F09,find,2014,2014,Loreto,Maynas,San Juan Bautista,Huaturi,12506.2,No,NA,NA,Double deleted
 MDP3669,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,3359,Yes,0,0,Double deleted
 MDP3671,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,480,Yes,0,0,Double deleted
 MDP3673,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,4050,Yes,0,0,Double deleted
-MDP3674,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
+MDP3674,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,9731,Yes,0,0,Double deleted
 MDP3679,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,13130,Yes,0,0,Double deleted
 MDP3703,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,3780,Yes,0,0,Double deleted
 MDP3735,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,5625,Yes,0,0,Double deleted
 MDP3740,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,1604,Yes,0,0,Double deleted
-MDP3751,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
+MDP3751,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,72,Yes,0,0,Double deleted
 MDP3849,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,4836,Yes,0,0,Double deleted
 MDP4142,NAMRU,2014,2014,Loreto,Maynas,Iquitos,Hospital Apoyo,11543,Yes,0,0,Double deleted
 MDP3797,NAMRU,2014,2014,Loreto,Maynas,Punchana,Padrecocha,3425,yes,1,1,Double deleted
@@ -796,14 +796,14 @@ MDP3879,NAMRU,2015,2015,Loreto,Maynas,Punchana,Padrecocha,4806,Yes,0,0,Double de
 MDP3881,NAMRU,2015,2015,Loreto,Maynas,Punchana,Padrecocha,34188,Yes,0,0,hrp2 deleted only
 MDP3903,NAMRU,2015,2015,Loreto,Maynas,Punchana,Padrecocha,13937,Yes,0,0,Double deleted
 MDP3907,NAMRU,2015,2015,Loreto,Maynas,Punchana,Padrecocha,5861,Yes,0,0,Double deleted
-MDP4181,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4181,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,761,Yes,0,0,Double deleted
 MDP4208,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,3429,Yes,0,0,hrp3 deleted only
 MDP4213,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,48,Yes,0,0,Double deleted
 MDP4239,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,1356,Yes,0,0,Double deleted
 MDP4267,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,2174,Yes,0,0,Double deleted
-MDP4275,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,1,1,Wild-type
+MDP4275,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,9943,Yes,1,1,Wild-type
 MDP4301,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,44490,Yes,0,1,Double deleted
-MDP4302,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,1,0,Wild-type
+MDP4302,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,887,Yes,1,0,Wild-type
 MDP4303,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,1292,Yes,1,1,Wild-type
 MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double deleted
 110046072,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,UrcoMiraño,0.17585826,No,NA,NA,NA
@@ -815,10 +815,10 @@ MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double
 102015042,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,12459.1,No,NA,NA,Double deleted
 102042042,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,24.9,No,NA,NA,NA
 102045012,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,107.3,No,NA,NA,Double deleted
-102047022,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,NA
+102047022,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,6728.5,No,NA,NA,NA
 102020032,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,5346.7,No,NA,NA,Double deleted
 102030012,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,23.6,No,NA,NA,NA
-102031042,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,NA
+102031042,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,7.4,No,NA,NA,NA
 102018062,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
 102041022,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,2.7,No,NA,NA,NA
 102062022,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
@@ -838,18 +838,18 @@ MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double
 102014013,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.3,No,NA,NA,NA
 102014023,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
 102015043,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,13.8,No,NA,NA,NA
-102017023,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,Double deleted
+102017023,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,818.4,No,NA,NA,Double deleted
 102023013,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,2.8,No,NA,NA,NA
 102026033,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
 102030013,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,10.7,No,NA,NA,NA
-102037073,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,13228408.9,No,NA,NA,NA
+102037073,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,NA
 102041023,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,4.2,No,NA,NA,NA
 102047023,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.4,No,NA,NA,NA
 102031043,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.4,No,NA,NA,NA
 102031116,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,2.822851904,No,NA,NA,NA
 102042043,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,10.6,No,NA,NA,NA
 102045013,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.2,No,NA,NA,NA
-102061033,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,NA
+102061033,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,8.7,No,NA,NA,NA
 104017043,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Primero de Enero,0,No,NA,NA,NA
 104021063,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Primero de Enero,0,No,NA,NA,NA
 104006022,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Primero de Enero,2.050588322,No,NA,NA,NA
@@ -857,7 +857,7 @@ MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double
 110045014,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,0,No,NA,NA,NA
 110072014,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,0,No,NA,NA,NA
 102006014,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.2,No,NA,NA,NA
-102014014,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,NA
+102014014,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,63.8,No,NA,NA,NA
 102014024,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,2,No,NA,NA,NA
 102033024,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,47.2,No,NA,NA,NA
 102041024,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,5457.9,No,NA,NA,Double deleted
@@ -878,12 +878,12 @@ MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double
 102030025,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
 102033025,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,2,No,NA,NA,NA
 102042055,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
-102054025,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,NA
+102054025,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,9.3,No,NA,NA,NA
 102001055,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,13.7,No,NA,NA,NA
 102001085,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,40.1,No,NA,NA,NA
 102043075,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,275.7,No,NA,NA,NA
 102065075,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
-101014025,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Gamitanacocha,NA,No,NA,NA,NA
+101014025,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Gamitanacocha,9.2,No,NA,NA,NA
 102020055,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
 104006025,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Primero de Enero,1.4,No,NA,NA,NA
 102016065,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
@@ -917,7 +917,7 @@ MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double
 102026026,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,3.7,No,NA,NA,NA
 102026036,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,2.8,No,NA,NA,NA
 102026056,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.2,No,NA,NA,NA
-102028036,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,NA
+102028036,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,6.2,No,NA,NA,NA
 102028046,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.6,No,NA,NA,NA
 102030016,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,2.4,No,NA,NA,NA
 102030086,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
@@ -934,8 +934,8 @@ MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double
 102018046,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.9,No,NA,NA,NA
 102020026,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
 102020056,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
-102056136,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,Double deleted
-102023016,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,NA,No,NA,NA,NA
+102056136,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,8149.8,No,NA,NA,Double deleted
+102023016,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,9.2,No,NA,NA,NA
 102031066,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,4.8,No,NA,NA,NA
 102043046,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,0,No,NA,NA,NA
 102036016,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Libertad,1.5,No,NA,NA,NA
@@ -955,7 +955,7 @@ MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double
 110046016,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,1.4,No,NA,NA,NA
 110047096,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,0,No,NA,NA,NA
 110060016,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,1.2,No,NA,NA,NA
-110065056,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,NA,No,NA,NA,NA
+110065056,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,65.9,No,NA,NA,NA
 110069066,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,0,No,NA,NA,NA
 110001016,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,4.1,No,NA,NA,NA
 110019056,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,0,No,NA,NA,NA
@@ -963,7 +963,7 @@ MDP4314,NAMRU,2015,2015,Loreto,Maynas,Iquitos,Hospital Apoyo,5582,Yes,0,0,Double
 110024066,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,1.4,No,NA,NA,NA
 110024076,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,0,No,NA,NA,NA
 110028056,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,0,No,NA,NA,NA
-110028086,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,NA,No,NA,NA,NA
+110028086,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,6.5,No,NA,NA,NA
 110038076,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,26.3,No,NA,NA,NA
 110041016,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,4,No,NA,NA,NA
 110045066,circulo estudio corto,2015,2015,Loreto,Maynas,Mazán,Urcomiraño,2.5,No,NA,NA,NA
@@ -1001,8 +1001,8 @@ MDP3964,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,NA,No,NA,NA,Double del
 MDP3965,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,2019,Yes,0,0,Double deleted
 MDP3966,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,2239,Yes,0,0,Double deleted
 MDP3974,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,517,Yes,0,0,Double deleted
-MDP3976,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
-MDP3978,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
+MDP3976,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,6239,Yes,0,0,Double deleted
+MDP3978,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,7177,Yes,0,0,Double deleted
 MDP3979,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,3991,Yes,0,0,Double deleted
 MDP3981,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,5050,Yes,0,0,Wild-type
 MDP3983,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,580,Yes,1,1,Double deleted
@@ -1011,41 +1011,41 @@ MDP3992,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,1158,Yes,1,1,hrp3 dele
 MDP3995,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,2376,Yes,0,0,Double deleted
 MDP4317,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,22138,Yes,0,0,Double deleted
 MDP4318,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,11612,Yes,0,1,Double deleted
-MDP4324,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4324,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,8220,Yes,0,0,Double deleted
 MDP4349,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1971,Yes,0,0,Double deleted
 MDP4393,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,3429,Yes,1,0,Wild-type
 MDP4403,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,21728,Yes,0,0,Double deleted
 MDP4425,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,14940,Yes,0,0,Double deleted
 MDP4428,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,11592,Yes,0,0,Double deleted
-MDP4429,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
-MDP4444,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
-MDP4450,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
-MDP4452,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4429,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,750,Yes,0,0,Double deleted
+MDP4444,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,7405,Yes,0,0,Double deleted
+MDP4450,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,9505,Yes,0,0,Double deleted
+MDP4452,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,7223,Yes,0,0,Double deleted
 MDP4457,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,23020,Yes,0,0,Double deleted
 MDP4463,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,2584,Yes,0,0,Double deleted
-MDP4477,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
-MDP4485,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4477,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,8171,Yes,0,0,Double deleted
+MDP4485,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,794,Yes,0,0,Double deleted
 MDP4492,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1921,Yes,0,0,Double deleted
 MDP4497,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,2049,Yes,0,0,Double deleted
 MDP4500,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,2376,Yes,0,0,Double deleted
 MDP4501,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,No,NA,NA,Double deleted
-MDP4502,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4502,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,6270,Yes,0,0,Double deleted
 MDP4503,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,19647,Yes,0,0,Double deleted
 MDP4515,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,15495,Yes,0,0,Double deleted
-MDP4520,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4520,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,6180,Yes,0,0,Double deleted
 MDP4522,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,5192,Yes,0,0,Double deleted
 MDP4523,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,4306,Yes,0,0,Double deleted
 MDP4527,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,2854,Yes,0,0,Double deleted
-MDP4531,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4531,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,6057,Yes,0,0,Double deleted
 MDP4536,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1752,Yes,0,0,Double deleted
 MDP4538,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,17261,Yes,0,0,Double deleted
 MDP4543,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1398,Yes,0,0,Double deleted
 MDP4544,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,4629,Yes,0,0,Double deleted
 MDP4546,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1672,Yes,0,0,Double deleted
 MDP4547,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,3000,Yes,0,0,Double deleted
-MDP4549,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4549,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,600,Yes,0,0,Double deleted
 MDP4557,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,2000,Yes,0,0,Double deleted
-MDP4559,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4559,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,714,Yes,0,0,Double deleted
 MDP4570,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1350,No,NA,NA,Double deleted
 MDP4573,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,5561,Yes,0,0,Double deleted
 MDP4574,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1981,Yes,0,0,Double deleted
@@ -1060,8 +1060,8 @@ MDP4603,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,29268,Yes,0,0,Doubl
 MDP4605,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1086,Yes,0,0,Double deleted
 MDP4606,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,1579,Yes,0,0,Double deleted
 MDP4607,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,24,Yes,0,0,Double deleted
-MDP4615,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
-MDP4621,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4615,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,743,Yes,0,0,Double deleted
+MDP4621,NAMRU,2016,2016,Loreto,Maynas,Iquitos,Hospital Apoyo,9433,Yes,0,0,Double deleted
 MDP3926,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,3176,yes,0,0,Double deleted
 MDP3934,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,28029,no,NA,NA,Double deleted
 MDP3943,NAMRU,2016,2016,Loreto,Maynas,Punchana,Padrecocha,4746,yes,0,0,Double deleted
@@ -1129,37 +1129,37 @@ PE04F29,find,2017,2017,Loreto,Maynas,San Juan Bautista,,NA,No,NA,NA,hrp2 deleted
 PE04F30,find,2017,2017,Loreto,Maynas,San Juan Bautista,,NA,No,NA,NA,hrp2 deleted only
 PE04F31,find,2017,2017,Loreto,Maynas,San Juan Bautista,,NA,Yes,0,1,Double deleted
 PE04F32,find,2017,2017,Loreto,Maynas,San Juan Bautista,,NA,No,NA,NA,Double deleted
-MDP4646,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4646,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,6683,Yes,0,0,Double deleted
 MDP4647,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,3164,Yes,0,0,Double deleted
 MDP4653,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,34951,Yes,0,0,Double deleted
 MDP4672,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,1426,Yes,1,1,Wild-type
-MDP4711,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,1,1,Wild-type
-MDP4721,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,1,1,Wild-type
+MDP4711,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,6030,Yes,1,1,Wild-type
+MDP4721,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,8971,Yes,1,1,Wild-type
 MDP4726,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,3861,Yes,0,0,Double deleted
-MDP4744,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
-MDP4756,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
-MDP4760,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4744,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,9589,Yes,0,0,Double deleted
+MDP4756,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,7680,Yes,0,0,Double deleted
+MDP4760,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,7177,Yes,0,0,Double deleted
 MDP4761,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,1162,Yes,0,0,Double deleted
 MDP4768,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,14690,Yes,0,0,Double deleted
-MDP4792,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4792,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,8580,Yes,0,0,Double deleted
 MDP4797,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,1194,Yes,0,0,Double deleted
 MDP4800,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,2010,Yes,0,0,Double deleted
-MDP4806,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4806,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,8276,Yes,0,0,Double deleted
 MDP4808,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,3284,Yes,0,0,Double deleted
 MDP4809,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,17327,Yes,0,0,Double deleted
 MDP4815,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,17525,Yes,0,0,Double deleted
-MDP4828,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,0,0,Double deleted
+MDP4828,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,60,Yes,0,0,Double deleted
 MDP4831,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,2239,Yes,0,0,Double deleted
 MDP4836,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,10030,Yes,0,0,Double deleted
 MDP4841,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,3855,Yes,0,0,Double deleted
 MDP4843,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,4729,Yes,1,0,hrp3 deleted only
-MDP4846,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,NA,Yes,1,0,Wild-type
+MDP4846,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,6206,Yes,1,0,Wild-type
 MDP4861,NAMRU,2017,2017,Loreto,Maynas,Iquitos,Hospital Apoyo,1579,Yes,0,1,Double deleted
 MDP6017,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,29706,Yes,1,1,Wild-type
 MDP6027,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,10551,Yes,1,0,hrp3 deleted only
-MDP6029,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,1,1,Wild-type
-MDP6035,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
-MDP6043,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,1,0,hrp3 deleted only
+MDP6029,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,76559,Yes,1,1,Wild-type
+MDP6035,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,8899,Yes,0,0,Double deleted
+MDP6043,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,7910,Yes,1,0,hrp3 deleted only
 MDP6044,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,NA,No,NA,NA,NA
 MDP6049,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,5594,Yes,1,1,Wild-type
 MDP6086,NAMRU,2017,2017,Loreto,Maynas,Punchana,Padrecocha,1723,Yes,0,0,Double deleted
@@ -1182,35 +1182,35 @@ MDP4950,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,1435,Yes,0,0,Double de
 MDP4970,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,3750,Yes,0,0,Double deleted
 MDP4974,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,1463,Yes,0,0,Double deleted
 MDP4983,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,24,Yes,0,0,Double deleted
-MDP4987,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,NA,Yes,0,0,Double deleted
+MDP4987,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,7714,Yes,0,0,Double deleted
 MDP4989,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,429,Yes,0,0,Double deleted
 MDP4995,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,0,No,NA,NA,NA
 MDP4996,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,418,Yes,0,0,Double deleted
 MDP4999,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,4078,Yes,0,0,Double deleted
 MDP6257,NAMRU,2018,2018,Loreto,Maynas,Punchana,CS Bellavista-Nanay,11707,Yes,0,0,Double deleted
 MDP6271,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,10683,Yes,0,0,Double deleted
-MDP6281,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
+MDP6281,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,8268,Yes,0,0,Double deleted
 MDP6283,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,4306,Yes,0,0,Double deleted
 MDP6285,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,1441,Yes,0,0,Double deleted
 MDP6287,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,373,Yes,0,0,Double deleted
 MDP6288,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,408,Yes,0,0,Double deleted
-MDP6289,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,NA,Yes,0,0,Double deleted
+MDP6289,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,6603,Yes,0,0,Double deleted
 MDP6290,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,522,Yes,0,0,Double deleted
-MDP6292,NAMRU,2018,2018,Loreto,Maynas,Punchana,CS Bellavista-Nanay,NA,Yes,0,0,Double deleted
+MDP6292,NAMRU,2018,2018,Loreto,Maynas,Punchana,CS Bellavista-Nanay,7710,Yes,0,0,Double deleted
 MDP6293,NAMRU,2018,2018,Loreto,Maynas,Punchana,CS Bellavista-Nanay,11942,Yes,0,0,Double deleted
 MDP6296,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,1626,Yes,1,0,Double deleted
 MDP6299,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,18916,Yes,1,1,Wild-type
 MDP6305,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,1400,Yes,0,0,Double deleted
 MDP6306,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,2970,Yes,0,0,Double deleted
 MDP6311,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,178,Yes,0,0,Double deleted
-MDP6317,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,NA,Yes,1,1,Wild-type
+MDP6317,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Moronococha,750,Yes,1,1,Wild-type
 MDP6318,NAMRU,2018,2018,Loreto,Maynas,Iquitos,CS Tupac Amaru,59,Yes,1,1,Wild-type
 MDP6322,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,2927,Yes,0,0,Double deleted
-MDP6327,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,NA,Yes,0,0,Double deleted
-MDP6337,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,NA,Yes,1,1,Wild-type
+MDP6327,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,865,Yes,0,0,Double deleted
+MDP6337,NAMRU,2018,2018,Loreto,Maynas,San Juan Bautista,CS Santa Clara de Nanay,739,Yes,1,1,Wild-type
 MDP6342,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,10149,Yes,0,0,Double deleted
-MDP6346,NAMRU,2018,2018,Loreto,Maynas,Punchana,CS CS Bellavista-Nanay,NA,Yes,0,0,Double deleted
+MDP6346,NAMRU,2018,2018,Loreto,Maynas,Punchana,CS CS Bellavista-Nanay,8571,Yes,0,0,Double deleted
 MDP6352,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,36,Yes,0,0,Double deleted
 MDP6362,NAMRU,2018,2018,Loreto,Maynas,Punchana,Padrecocha,13043,Yes,0,0,Double deleted
-MDP6376,NAMRU,2018,2018,Loreto,Maynas,Punchana,CS Bellavista-Nanay,NA,Yes,0,0,Double deleted
+MDP6376,NAMRU,2018,2018,Loreto,Maynas,Punchana,CS Bellavista-Nanay,64593,Yes,0,0,Double deleted
 MDP4937,NAMRU,2018,2018,Loreto,Maynas,Iquitos,Morococha,5828,yes,0,0,Double deleted

@@ -71,12 +71,10 @@ metadata <- metadata %>%
   # one to avoid duplicates. It shouldn't matter here because they are in the same
   # month but 2 weeks apart. 
   mutate(parasitemia = ifelse(parasitemia == "Negative" | parasitemia == "negative",
-                              0, 
-                              ifelse(parasitemia > 5e+06, # biologically, parasitemia cannot
-                                     # be higher than 5 million (total number of red blood cells)
-                                     NA,
-                                     parasitemia))) %>% 
+                                    0, parasitemia)) %>% 
   mutate(parasitemia = as.numeric(parasitemia)) %>% 
+  # Removing outliers
+  mutate(parasitemia = ifelse(parasitemia > 1000000, NA, parasitemia)) %>% 
   mutate(sample_code = ifelse(grepl("^PE03F02", sample_code), 
                               gsub("_","-", sample_code),
                               sample_code)) %>% 
